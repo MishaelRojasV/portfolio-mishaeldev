@@ -1,0 +1,25 @@
+
+# DEPENDENCIAS
+node_modules
+
+# ARCHIVOS GENERADOS POR NEXT.JS
+.next
+
+# CONTROL DE VERSIONES
+.git
+.gitignore
+
+# ARCHIVOS DE DOCKER
+Dockerfile*
+compose*.yaml
+compose*.yml
+
+# ARCHIVOS TEMPORALES
+npm-debug.log*
+
+# VARIABLES DE ENTORNO
+.env*
+!.env.example
+
+# DOCUMENTACIÓN
+README.md

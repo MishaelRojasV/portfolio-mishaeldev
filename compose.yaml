@@ -1,0 +1,14 @@
+
+# ============================================================
+# CONFIGURACIÓN BASE DEL PORTAFOLIO
+# ============================================================
+services:
+
+    # SERVICIO PRINCIPAL
+    portfolio:
+
+        build:
+
+            context: .
+
+            dockerfile: Dockerfile

@@ -1,0 +1,31 @@
+
+# ============================================================
+# CONFIGURACIÓN DEL ENTORNO DE PRODUCCIÓN
+# ============================================================
+services:
+
+    portfolio:
+
+        build:
+            target: runner
+
+        container_name: portfolio_mishaeldev_prod
+
+        # --------------------------------------------------------
+        # PUERTOS
+        # --------------------------------------------------------
+        ports:
+
+            - "3001:3000"
+
+        # --------------------------------------------------------
+        # VARIABLES DE ENTORNO
+        # --------------------------------------------------------
+        environment:
+
+            NODE_ENV: production
+            NEXT_TELEMETRY_DISABLED: "1"
+
+        restart: unless-stopped
+
+        init: true
